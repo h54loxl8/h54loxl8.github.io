@@ -1,0 +1,1083 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>男ton志_男性生活方式视频平台_男士穿搭护肤原创内容</title>
+<meta name="description" content="男ton志官方网站，专注男性生活方式与形象管理的原创视频品牌，提供穿搭、护肤、健身、职场等高清专业内容，与创作者共建值得信赖的内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b2a3a'/%3E%3Cpath d='M20 46V18h10a9 9 0 0 1 0 18h-4v10z' fill='%23f6b73c'/%3E%3Ccircle cx='44' cy='24' r='5' fill='%23e4572e'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#1b2a3a;
+  --ink-2:#2c3e50;
+  --paper:#f4f6f8;
+  --card:#ffffff;
+  --line:#dde3e9;
+  --accent:#e4572e;
+  --accent-2:#f6b73c;
+  --muted:#6b7c8d;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(27,42,58,.08);
+  --sticky-h:104px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3,h4{line-height:1.35;font-weight:800}
+[id]{scroll-margin-top:calc(var(--sticky-h) + 16px)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.section{padding:64px 0}
+.section-hd{margin-bottom:34px}
+.section-hd .eyebrow{
+  display:inline-block;font-size:12px;letter-spacing:.22em;font-weight:700;
+  color:var(--accent);background:rgba(228,87,46,.1);padding:4px 12px;border-radius:999px;margin-bottom:12px;
+}
+.section-hd h2{font-size:clamp(24px,3.2vw,34px);letter-spacing:-.01em}
+.section-hd p{color:var(--muted);margin-top:10px;max-width:640px;font-size:15px}
+
+/* ============ 公告条 + 页头（吸顶） ============ */
+.sticky-shell{position:sticky;top:0;z-index:60}
+.notice{
+  background:linear-gradient(90deg,#1b2a3a,#26385c 55%,#33456b);
+  color:#e9eef5;font-size:13px;padding:8px 0;
+}
+.notice .wrap{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.notice .tag{
+  flex:0 0 auto;background:var(--accent);color:#fff;font-weight:700;
+  padding:1px 9px;border-radius:6px;font-size:11px;letter-spacing:.08em;
+}
+.notice .dot{color:var(--accent-2);font-weight:900}
+.notice a{color:#f6b73c;border-bottom:1px dashed rgba(246,183,60,.5)}
+.notice a:hover{color:#fff;border-color:#fff}
+.notice-note{color:#9fb0c4}
+
+.header{background:rgba(244,246,248,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.header .wrap{display:flex;align-items:center;gap:26px;height:66px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:19px;letter-spacing:-.02em;flex:0 0 auto}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;background:var(--ink);color:var(--accent-2);
+  display:grid;place-items:center;font-size:16px;font-weight:900;box-shadow:inset 0 -6px 0 rgba(228,87,46,.6);
+}
+.logo small{display:block;font-size:10px;font-weight:600;letter-spacing:.18em;color:var(--muted);line-height:1.1}
+.nav{display:flex;gap:4px;margin-left:6px;flex-wrap:wrap}
+.nav a{
+  font-size:14px;font-weight:600;color:var(--ink-2);padding:7px 11px;border-radius:8px;transition:.18s;
+}
+.nav a:hover{background:#e7ecf1;color:var(--accent)}
+.header-tools{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search{position:relative}
+.search input{
+  width:186px;height:38px;border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:0 38px 0 16px;font-size:13px;color:var(--ink);outline:none;transition:.2s;
+}
+.search input:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(228,87,46,.14);width:224px}
+.search button{
+  position:absolute;right:4px;top:4px;width:30px;height:30px;border:0;background:var(--ink);
+  color:#fff;border-radius:50%;display:grid;place-items:center;font-size:13px;
+}
+.search-hint{
+  position:absolute;top:46px;left:0;right:0;background:#fff;border:1px solid var(--line);
+  border-radius:12px;box-shadow:var(--shadow);padding:8px;font-size:13px;display:none;z-index:5;
+}
+.search-hint.show{display:block}
+.search-hint p{padding:6px 10px;color:var(--muted);font-size:12px}
+.search-hint a{display:block;padding:7px 10px;border-radius:8px;color:var(--ink-2);font-weight:600}
+.search-hint a:hover{background:#f1f4f7;color:var(--accent)}
+.btn-cta{
+  border:0;background:var(--accent);color:#fff;font-weight:700;font-size:13px;
+  padding:10px 18px;border-radius:999px;transition:.2s;box-shadow:0 6px 16px rgba(228,87,46,.28);
+}
+.btn-cta:hover{transform:translateY(-1px);background:#c9481f}
+.burger{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;width:40px;height:38px;font-size:17px;color:var(--ink)}
+
+/* ============ 首屏 全幅主视觉背景与浮动文字 ============ */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:radial-gradient(1200px 500px at 78% -10%,#3d5372 0%,#1b2a3a 55%,#14202e 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:repeating-linear-gradient(115deg,rgba(255,255,255,.028) 0 2px,transparent 2px 9px);
+}
+.hero .wrap{position:relative;z-index:2;padding:66px 22px 74px;max-width:1180px;margin:0 auto}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.16em;
+  border:1px solid rgba(246,183,60,.5);color:var(--accent-2);padding:5px 14px;border-radius:999px;margin-bottom:20px;
+}
+.hero-badge i{width:6px;height:6px;border-radius:50%;background:var(--accent-2);display:inline-block;animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+h1{
+  font-size:clamp(38px,5.6vw,64px);letter-spacing:-.03em;line-height:1.12;font-weight:900;
+}
+h1 em{font-style:normal;color:var(--accent-2);position:relative}
+.hero-lead{font-size:16.5px;color:#c8d4e2;margin-top:18px;max-width:520px}
+.hero-intro{
+  margin-top:22px;font-size:14px;color:#a9b9cc;border-left:3px solid var(--accent);
+  padding:2px 0 2px 16px;max-width:560px;line-height:1.85;
+}
+.hero-stats{display:flex;gap:34px;margin-top:32px;flex-wrap:wrap}
+.hero-stats b{font-size:29px;font-weight:900;display:block;letter-spacing:-.02em;color:#fff}
+.hero-stats b span{font-size:15px;color:var(--accent-2)}
+.hero-stats small{font-size:12.5px;color:#8fa1b6;letter-spacing:.05em}
+.hero-actions{display:flex;gap:14px;margin-top:32px;flex-wrap:wrap}
+.btn-primary,.btn-ghost{
+  border:0;font-weight:700;font-size:14px;padding:13px 26px;border-radius:999px;transition:.2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 22px rgba(228,87,46,.35)}
+.btn-primary:hover{transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.26)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.hero-visual{position:relative}
+.hero-visual .frame{
+  border-radius:20px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.14);
+}
+.hero-visual .frame img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.hero-float{
+  position:absolute;left:-18px;bottom:22px;background:rgba(255,255,255,.96);color:var(--ink);
+  padding:12px 16px;border-radius:12px;box-shadow:0 14px 30px rgba(0,0,0,.3);font-size:12.5px;font-weight:700;
+  display:flex;align-items:center;gap:10px;
+}
+.hero-float .play{width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:12px}
+.hero-float small{display:block;font-weight:500;color:var(--muted);font-size:11px}
+
+/* ============ 品牌解析 / 深度解析 ============ */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.prose h3{font-size:19px;margin:26px 0 10px;padding-left:14px;border-left:4px solid var(--accent-2)}
+.prose h3:first-child{margin-top:0}
+.prose p{color:var(--ink-2);font-size:15px;margin-bottom:12px}
+.prose strong{color:var(--accent);font-weight:800}
+.quote-card{
+  background:linear-gradient(160deg,#1b2a3a,#2c3e50);color:#e9eef5;border-radius:18px;padding:30px;
+  box-shadow:var(--shadow);position:sticky;top:calc(var(--sticky-h) + 20px);
+}
+.quote-card .qmark{font-size:44px;line-height:1;color:var(--accent-2);font-weight:900}
+.quote-card p{font-size:15px;color:#c8d4e2;margin:8px 0 20px}
+.quote-card .mini-stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.quote-card .mini-stats div{background:rgba(255,255,255,.06);border-radius:10px;padding:12px 14px}
+.quote-card .mini-stats b{display:block;font-size:20px;color:var(--accent-2)}
+.quote-card .mini-stats small{font-size:11.5px;color:#93a5ba}
+
+/* ============ 视频：一幅重点大图 + 文字列表 ============ */
+.feature-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:26px}
+.feature-main{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);position:relative;transition:.25s;
+}
+.feature-main:hover{transform:translateY(-4px);box-shadow:0 18px 38px rgba(27,42,58,.14)}
+.feature-main img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.feature-main .body{padding:20px 22px 22px}
+.feature-main h3{font-size:21px;margin-bottom:8px}
+.feature-main p{font-size:14px;color:var(--muted);margin-bottom:14px}
+.meta-row{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);align-items:center}
+.tag{
+  display:inline-block;font-size:11.5px;font-weight:700;padding:2px 10px;border-radius:6px;
+  background:rgba(27,42,58,.07);color:var(--ink-2);
+}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 14px}
+
+.video-list{display:flex;flex-direction:column;gap:0}
+.video-row{
+  display:flex;gap:16px;padding:16px 4px;border-bottom:1px dashed var(--line);align-items:flex-start;transition:.2s;
+}
+.video-row:hover{background:#eef2f6;border-radius:10px;padding-left:12px;padding-right:12px}
+.video-row .num{
+  flex:0 0 26px;height:26px;border-radius:7px;background:var(--ink);color:var(--accent-2);
+  font-size:12px;font-weight:900;display:grid;place-items:center;margin-top:2px;
+}
+.video-row h4{font-size:15.5px;margin-bottom:4px}
+.video-row p{font-size:13px;color:var(--muted);margin-bottom:7px}
+.row-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;font-size:12px;font-weight:700;
+  padding:4px 11px;color:var(--ink-2);display:inline-flex;align-items:center;gap:5px;transition:.18s;
+}
+.act:hover{border-color:var(--accent);color:var(--accent)}
+.act.on{background:rgba(228,87,46,.1);border-color:var(--accent);color:var(--accent)}
+
+/* ============ 专题 ============ */
+.topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.topic{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;
+  display:flex;flex-direction:column;gap:12px;transition:.22s;
+}
+.topic:hover{transform:translateY(-4px);border-color:#c3ced9;box-shadow:var(--shadow)}
+.topic .status{font-size:11.5px;font-weight:800;letter-spacing:.08em;color:var(--accent);display:flex;align-items:center;gap:6px}
+.topic .status i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+.topic h3{font-size:18px}
+.topic > p{font-size:13.5px;color:var(--muted)}
+.topic ol{list-style:none;display:flex;flex-direction:column;gap:7px;margin-top:auto;padding-top:6px;border-top:1px dashed var(--line)}
+.topic ol li{font-size:13px;color:var(--ink-2);display:flex;gap:8px}
+.topic ol li::before{content:"▸";color:var(--accent-2);font-weight:900;flex:0 0 auto}
+
+/* ============ 作者：双列简介 ============ */
+.authors{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.author{
+  display:flex;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px;align-items:flex-start;transition:.22s;text-align:left;width:100%;border-width:1px;
+}
+.author:hover{border-color:var(--accent-2);box-shadow:var(--shadow);transform:translateY(-3px)}
+.avatar{
+  flex:0 0 56px;width:56px;height:56px;border-radius:16px;display:grid;place-items:center;
+  font-weight:900;font-size:22px;color:#fff;letter-spacing:-.02em;
+}
+.author .info{min-width:0}
+.author h3{font-size:16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.author h3 span{font-size:11px;font-weight:700;background:rgba(27,42,58,.07);color:var(--ink-2);padding:1px 8px;border-radius:5px}
+.author .nums{font-size:12px;color:var(--muted);margin:5px 0 7px;display:flex;gap:12px;flex-wrap:wrap}
+.author p{font-size:13px;color:var(--ink-2);line-height:1.7}
+
+/* ============ 评论：双列短评 ============ */
+.comments{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.comment{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;position:relative;
+}
+.comment:nth-child(3n+1){background:linear-gradient(150deg,#fff,#f6f8fb)}
+.comment .who{display:flex;align-items:center;gap:10px;margin-bottom:9px}
+.comment .who b{font-size:13.5px}
+.comment .who small{color:var(--muted);font-size:11.5px}
+.comment .mini-av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:12px;font-weight:800}
+.comment p{font-size:13.5px;color:var(--ink-2)}
+.comment .stars{color:var(--accent-2);font-size:12.5px;letter-spacing:.1em;margin-top:8px}
+
+/* ============ 动态 / 合作 ============ */
+.dual-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:start}
+.news{list-style:none;display:flex;flex-direction:column}
+.news li{
+  display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);align-items:flex-start;
+}
+.news time{flex:0 0 66px;font-size:12px;color:var(--muted);font-weight:700;padding-top:2px}
+.news b{font-size:14.5px;display:block;margin-bottom:3px}
+.news p{font-size:13px;color:var(--muted)}
+.partners{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.partner{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;text-align:center;
+  font-weight:800;font-size:13.5px;color:var(--ink-2);transition:.2s;
+}
+.partner:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+.partner small{display:block;font-weight:500;font-size:11.5px;color:var(--muted);margin-top:3px}
+
+/* ============ FAQ ============ */
+.faq{max-width:840px;margin:0 auto}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden;
+}
+.faq summary{
+  cursor:pointer;padding:16px 20px;font-weight:700;font-size:15px;list-style:none;display:flex;align-items:center;gap:12px;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{
+  content:"+";flex:0 0 22px;width:22px;height:22px;border-radius:6px;background:rgba(228,87,46,.1);
+  color:var(--accent);display:grid;place-items:center;font-weight:900;font-size:14px;
+}
+.faq details[open] summary::before{content:"−";background:var(--accent);color:#fff}
+.faq details[open] summary{color:var(--accent)}
+.faq .ans{padding:0 20px 18px 54px;font-size:14px;color:var(--muted)}
+
+/* ============ 投稿 / 联系 ============ */
+.cta-band{
+  background:linear-gradient(120deg,#1b2a3a,#2c3e50 60%,#3a4f6b);border-radius:20px;color:#fff;
+  padding:44px;display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center;
+  box-shadow:0 22px 50px rgba(27,42,58,.25);
+}
+.cta-band h2{font-size:clamp(22px,2.8vw,30px);margin-bottom:12px}
+.cta-band p{color:#b8c6d6;font-size:14.5px;max-width:520px}
+.cta-band .actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end}
+
+/* ============ 页脚 ============ */
+.footer{background:#14202e;color:#93a5ba;padding:56px 0 0;margin-top:64px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.footer h4{color:#fff;font-size:14px;margin-bottom:14px;letter-spacing:.04em}
+.footer p{font-size:13px;line-height:1.9}
+.footer ul{list-style:none;display:flex;flex-direction:column;gap:8px;font-size:13px}
+.footer ul a:hover{color:var(--accent-2)}
+.footer .brandline{display:flex;align-items:center;gap:10px;color:#fff;font-weight:900;font-size:18px;margin-bottom:14px}
+.footer .mark{width:30px;height:30px;border-radius:9px;background:var(--accent);display:grid;place-items:center;color:#fff;font-size:14px}
+.footer-bottom{
+  margin-top:40px;border-top:1px solid rgba(255,255,255,.1);padding:20px 0;font-size:12.5px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:#728597;
+}
+
+/* ==== 弹窗 ==== */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,32,46,.6);backdrop-filter:blur(3px);z-index:120;
+  display:none;align-items:center;justify-content:center;padding:20px;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:480px;width:100%;padding:28px;position:relative;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
+.modal h3{font-size:19px;margin-bottom:8px}
+.modal p{font-size:14px;color:var(--muted);margin-bottom:16px}
+.modal textarea,.modal input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:11px 13px;font-size:14px;
+  font-family:inherit;margin-bottom:12px;outline:none;
+}
+.modal textarea:focus,.modal input:focus{border-color:var(--accent)}
+.modal .close{
+  position:absolute;right:14px;top:12px;border:0;background:#f0f3f6;border-radius:50%;
+  width:30px;height:30px;font-size:15px;color:var(--ink-2);
+}
+.modal .send{width:100%;border:0;background:var(--accent);color:#fff;font-weight:800;padding:12px;border-radius:10px;font-size:14px}
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:var(--ink);color:#fff;
+  padding:11px 22px;border-radius:999px;font-size:13.5px;font-weight:600;opacity:0;pointer-events:none;
+  transition:.25s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:44px;height:44px;border-radius:50%;border:0;
+  background:var(--ink);color:#fff;font-size:16px;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:.25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+
+@media (max-width:980px){
+  .hero-grid,.split,.feature-grid,.dual-grid,.cta-band{grid-template-columns:1fr}
+  .topics{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .quote-card{position:static}
+  .cta-band .actions{justify-content:flex-start}
+}
+@media (max-width:760px){
+  :root{--sticky-h:96px}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;
+    padding:12px 18px 18px;border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(27,42,58,.12);
+  }
+  .nav.open{display:flex}
+  .header .wrap{height:58px;gap:12px;position:relative}
+  .burger{display:grid;place-items:center;order:3;margin-left:auto}
+  .header-tools{margin-left:0}
+  .search input{width:120px}
+  .search input:focus{width:150px}
+  .btn-cta{display:none}
+  .authors,.comments,.topics,.partners{grid-template-columns:1fr}
+  .hero .wrap{padding:44px 22px 54px}
+  .footer-grid{grid-template-columns:1fr}
+  .section{padding:48px 0}
+  .cta-band{padding:30px 22px}
+  .notice .wrap{font-size:12px;gap:8px}
+  .hero-float{left:8px;bottom:10px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-shell">
+  <div class="notice" role="region" aria-label="官方公告">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <span class="dot">●</span>
+      <span>「男ton志」2026 冬季企划《质感三十天》正式上线，首批 12 期高清视频已更新</span>
+      <span class="notice-note">·</span>
+      <a href="#topics">查看专题 &rarr;</a>
+      <span class="notice-note">· 创作者招募报名进行中</span>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="wrap">
+      <a href="#hero" class="logo" aria-label="男ton志官方网站首页">
+        <span class="mark">T</span>
+        <span>男ton志<small>MANTON JOURNAL</small></span>
+      </a>
+      <nav class="nav" id="mainNav" aria-label="主导航">
+        <a href="#about">品牌解析</a>
+        <a href="#videos">精选视频</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#voices">用户口碑</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">帮助</a>
+      </nav>
+      <div class="header-tools">
+        <div class="search">
+          <input id="searchInput" type="search" placeholder="搜索穿搭、护肤、健身…" aria-label="站内搜索">
+          <button id="searchBtn" aria-label="开始搜索">⌕</button>
+          <div class="search-hint" id="searchHint"></div>
+        </div>
+        <button class="btn-cta" id="openSubmit2">投稿入口</button>
+        <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="hero">
+
+  <!-- S2 品牌首屏 -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="hero-badge"><i></i>原创内容 · 值得信赖的视频品牌官网</span>
+          <h1>男ton志<em>男士生活</em>视频志</h1>
+          <p class="hero-lead">一个为成年男性准备的原创视频平台：聊穿搭、护肤、健身、职场与日常，把品质生活拆成可以照着做的一步步。</p>
+          <p class="hero-intro">作为专注男性生活方式的品牌官网，男ton志以「真实、专业、可执行」为标准深耕垂直领域，持续运营原创精品内容，与创作者、企业伙伴共建高品质内容生态。</p>
+          <div class="hero-stats">
+            <div><b>1,280<span>+</span></b><small>原创高清视频</small></div>
+            <div><b>86<span>万</span></b><small>社区注册用户</small></div>
+            <div><b>4.9<span>/5</span></b><small>用户口碑评分</small></div>
+          </div>
+          <div class="hero-actions">
+            <button class="btn-primary" onclick="document.getElementById('videos').scrollIntoView({behavior:'smooth'})">看精选视频</button>
+            <button class="btn-ghost" id="openSubmit">我要投稿</button>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="frame">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 550'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23263a55'/%3E%3Cstop offset='1' stop-color='%2314202e'/%3E%3C/linearGradient%3E%3ClinearGradient id='g2' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23f6b73c'/%3E%3Cstop offset='1' stop-color='%23e4572e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='550' fill='url(%23g1)'/%3E%3Ccircle cx='640' cy='120' r='150' fill='%23f6b73c' opacity='0.18'/%3E%3Crect x='90' y='150' width='230' height='310' rx='18' fill='%233a4f6b'/%3E%3Crect x='330' y='110' width='210' height='350' rx='18' fill='url(%23g2)' opacity='0.92'/%3E%3Crect x='560' y='190' width='160' height='270' rx='18' fill='%23e9eef5' opacity='0.9'/%3E%3Cpath d='M330 110 L540 110 L540 460 L330 460 Z' fill='none' stroke='%23fff' stroke-opacity='0.25' stroke-width='2'/%3E%3Cpath d='M120 210 h170 M120 250 h140 M120 290 h150' stroke='%23f6b73c' stroke-width='9' stroke-linecap='round' opacity='0.85'/%3E%3Ccircle cx='370' cy='200' r='34' fill='%2314202e'/%3E%3Cpath d='M378 186 l24 14 -24 14 z' fill='%23fff'/%3E%3Ctext x='600' y='260' font-family='sans-serif' font-size='30' font-weight='bold' fill='%231b2a3a'%3E30%3C/text%3E%3Ctext x='600' y='292' font-family='sans-serif' font-size='16' fill='%232c3e50'%3E质感企划%3C/text%3E%3Ctext x='100' y='500' font-family='sans-serif' font-size='20' fill='%23c8d4e2' opacity='0.9'%3E男ton志 · 冬季主视觉%3C/text%3E%3C/svg%3E"
+                 alt="男ton志冬季企划主视觉：衣橱与护肤台三组场景并排展示" width="800" height="550">
+          </div>
+          <div class="hero-float">
+            <span class="play">▶</span>
+            <span>本期看点<small>一件大衣的七种穿法</small></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌解析 -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section-hd">
+        <span class="eyebrow">品牌深度解析</span>
+        <h2>男ton志如何做一档值得信赖的男性视频内容</h2>
+        <p>我们从选题、拍摄到审核都按企业级标准执行，让每一条高清视频都能被看见、被复用、被讨论。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <h3>选品逻辑：先解决真实场景，再谈风格</h3>
+          <p>男ton志的选题会先问三个问题：这件事男性每周会遇到几次、做错后有没有代价、有没有一次能讲清楚的做法。比如通勤外套的肩线、衬衫领口与脖围的比例、油皮在冬季的清洁频次，都是编辑团队在读者问卷与评论区里反复确认过的高频困扰。</p>
+          <p>我们把每个选题拆成「场景—错误示范—可执行步骤—成本区间」四段，视频时长控制在 6 到 12 分钟。作为品牌官网，我们坚持原创拍摄、不搬用素材，所有服装、护肤品的实测数据都在画面里同步标注，减少观众二次判断的成本。</p>
+          <h3>制作标准：高清、可复用、有信息密度</h3>
+          <p>平台采用统一的多机位拍摄与调色规范，关键步骤会提供定格特写与对比图，方便观众暂停截图。每条视频下方附带文字攻略与工具清单，用户可以直接下载留用。这种「视频 + 攻略」的组合，让内容在通勤、出差、换季等场景里反复被打开，也让男ton志在男士垂直领域逐步建立起口碑。</p>
+          <p>我们同时提供创作者共创通道：投稿者提交脚本与素材，编辑团队负责审校与后期支持，成片署名双方共有。过去一年，社区共创内容占比提升到 34%，评论区的讨论密度也随之上升。</p>
+          <h3>社区与生态：让创作者被看见</h3>
+          <p>男ton志把社区视为内容生态的一部分，而不是附属品。每位创作者都有独立的作品页与数据面板，粉丝可以按领域标签筛选、收藏与点赞；品牌方则可以发起挑战赛、投票与征集活动，把真实需求带回内容生产端。</p>
+          <p>为了保持品质稳定，我们设立了三层审核：领域编辑初审、数据复核、社区投票反馈。通过审核的精品内容会进入首页推荐与专题库，未通过的也会收到具体修改建议——这条反馈机制，是社区愿意长期停留的重要原因。</p>
+        </div>
+        <aside class="quote-card">
+          <div class="qmark">“</div>
+          <p>男ton志想做的不是「教男人变好看」，而是把生活里那些说不清楚的细节，变成可执行的方案。</p>
+          <div class="mini-stats">
+            <div><b>34%</b><small>社区共创内容占比</small></div>
+            <div><b>6-12<span style="font-size:12px">分钟</span></b><small>单条视频时长区间</small></div>
+            <div><b>12</b><small>在更专题企划</small></div>
+            <div><b>98%</b><small>内容审核通过后复看率</small></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 视频内容 -->
+  <section class="section" id="videos" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-hd">
+        <span class="eyebrow">精选视频</span>
+        <h2>本周值得看的男ton志原创视频</h2>
+        <p>一条重点长片配五条短条目，覆盖穿搭、护肤、健身与职场四个方向，全部为高清正版内容。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-main">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='a1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23e9eef5'/%3E%3Cstop offset='1' stop-color='%23cbd7e3'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23a1)'/%3E%3Crect x='60' y='60' width='180' height='330' rx='14' fill='%232c3e50'/%3E%3Crect x='90' y='90' width='120' height='60' rx='8' fill='%23f6b73c'/%3E%3Crect x='90' y='170' width='120' height='14' rx='7' fill='%23e9eef5' opacity='0.7'/%3E%3Crect x='90' y='200' width='90' height='14' rx='7' fill='%23e9eef5' opacity='0.5'/%3E%3Crect x='300' y='40' width='200' height='370' rx='14' fill='%23e4572e' opacity='0.92'/%3E%3Cpath d='M340 130 h120 M340 170 h100 M340 210 h110 M340 250 h80' stroke='%23fff' stroke-width='12' stroke-linecap='round' opacity='0.85'/%3E%3Crect x='540' y='100' width='200' height='280' rx='14' fill='%23fff'/%3E%3Ccircle cx='640' cy='180' r='40' fill='%23f6b73c'/%3E%3Cpath d='M628 164 l26 16 -26 16 z' fill='%231b2a3a'/%3E%3Crect x='570' y='250' width='140' height='12' rx='6' fill='%23cbd7e3'/%3E%3Crect x='570' y='280' width='100' height='12' rx='6' fill='%23cbd7e3'/%3E%3Crect x='570' y='310' width='120' height='12' rx='6' fill='%23e4572e' opacity='0.6'/%3E%3C/svg%3E"
+               alt="男ton志大衣穿搭教程：三套搭配方案与单品对比画面" width="800" height="450">
+          <div class="body">
+            <div class="tags"><span class="tag">穿搭</span><span class="tag">冬季企划</span><span class="tag">高清</span></div>
+            <h3>一件大衣的七种穿法：从通勤到周末</h3>
+            <p>用一件中长款羊毛大衣，拆解七种场合的搭配逻辑，附每套的成本区间与替代单品建议。</p>
+            <div class="meta-row">
+              <span>作者：老周不将就</span><span>播放 12.4 万</span><span>点赞 6,821</span><span>收藏 3,402</span>
+            </div>
+            <div class="row-actions" style="margin-top:14px">
+              <button class="act like-btn">♡ 点赞 <b>6821</b></button>
+              <button class="act fav-btn">☆ 收藏</button>
+              <button class="act copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="video-list">
+          <article class="video-row">
+            <span class="num">1</span>
+            <div style="min-width:0">
+              <h4>油皮冬季洁面实测：三款洁面三十天记录</h4>
+              <p>实测对比起泡度、紧绷感与下午出油时间，给出不同预算的替换建议。</p>
+              <div class="tags"><span class="tag">护肤</span><span class="tag">深度测评</span></div>
+              <div class="row-actions">
+                <span class="meta-row">陈默 · 8.1 万播放</span>
+                <button class="act like-btn">♡ <b>3920</b></button>
+                <button class="act fav-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </article>
+          <article class="video-row">
+            <span class="num">2</span>
+            <div style="min-width:0">
+              <h4>办公室久坐的人，如何用 15 分钟练到肩背</h4>
+              <p>无器械、可在地面完成的肩颈与背部激活，跟练版附呼吸节奏提示。</p>
+              <div class="tags"><span class="tag">健身</span><span class="tag">实用技巧</span></div>
+              <div class="row-actions">
+                <span class="meta-row">阿准教练 · 6.7 万播放</span>
+                <button class="act like-btn">♡ <b>4105</b></button>
+                <button class="act fav-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </article>
+          <article class="video-row">
+            <span class="num">3</span>
+            <div style="min-width:0">
+              <h4>面试前一晚的准备清单：从衬衫到表达</h4>
+              <p>把形象管理与表达训练放在同一张清单里，附可打印的检查表。</p>
+              <div class="tags"><span class="tag">职场</span><span class="tag">攻略</span></div>
+              <div class="row-actions">
+                <span class="meta-row">许一川 · 5.3 万播放</span>
+                <button class="act like-btn">♡ <b>2876</b></button>
+                <button class="act fav-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </article>
+          <article class="video-row">
+            <span class="num">4</span>
+            <div style="min-width:0">
+              <h4>30 岁男生的客厅改造：预算一万以内</h4>
+              <p>灯光、收纳与色温三层改造，实拍前后对比，附采购清单。</p>
+              <div class="tags"><span class="tag">家居</span><span class="tag">生活方式</span></div>
+              <div class="row-actions">
+                <span class="meta-row">木木在场 · 4.9 万播放</span>
+                <button class="act like-btn">♡ <b>2310</b></button>
+                <button class="act fav-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </article>
+          <article class="video-row">
+            <span class="num">5</span>
+            <div style="min-width:0">
+              <h4>发型与脸型匹配指南：五种常见脸型对照</h4>
+              <p>用对照图快速定位适合自己的长度与分缝，避免盲目跟风。</p>
+              <div class="tags"><span class="tag">形象管理</span><span class="tag">知识科普</span></div>
+              <div class="row-actions">
+                <span class="meta-row">剃刀阿哲 · 3.8 万播放</span>
+                <button class="act like-btn">♡ <b>1987</b></button>
+                <button class="act fav-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 专题企划 -->
+  <section class="section" id="topics">
+    <div class="wrap">
+      <div class="section-hd">
+        <span class="eyebrow">专题企划</span>
+        <h2>男ton志持续运营的三个专题</h2>
+        <p>每个专题以周为单位更新，包含视频、图文攻略与社区投票，形成完整的内容生态闭环。</p>
+      </div>
+      <div class="topics">
+        <article class="topic">
+          <span class="status"><i></i>更新中 · 第 12 期</span>
+          <h3>质感三十天</h3>
+          <p>把形象管理拆成三十个日常动作：每天一件事，从衣领清洁到皮鞋养护，跟着做就能看到变化。</p>
+          <ol>
+            <li>第 1 周：衣橱减法与基础款清单</li>
+            <li>第 2 周：护肤流程与季节调整</li>
+            <li>第 3 周：体态与步态训练</li>
+          </ol>
+        </article>
+        <article class="topic">
+          <span class="status"><i></i>更新中 · 第 7 期</span>
+          <h3>工位改造计划</h3>
+          <p>面向久坐男性的办公场景方案，从椅子高度到桌面收纳，把每天八小时的环境重新设计一遍。</p>
+          <ol>
+            <li>椅子与屏幕高度的三步校准</li>
+            <li>桌面收纳的三种成本方案</li>
+            <li>午休恢复的十分钟流程</li>
+          </ol>
+        </article>
+        <article class="topic">
+          <span class="status"><i></i>更新中 · 第 4 期</span>
+          <h3>一人食也认真</h3>
+          <p>下班后四十分钟能完成的家常菜，讲究食材搭配与清洗效率，不做花架子。</p>
+          <ol>
+            <li>一周备菜的时间分配表</li>
+            <li>三种基础酱汁的复用方式</li>
+            <li>厨房清洁的收尾流程</li>
+          </ol>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 创作者矩阵 -->
+  <section class="section" id="authors" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-hd">
+        <span class="eyebrow">创作者矩阵</span>
+        <h2>与男ton志长期合作的创作者</h2>
+        <p>他们来自造型、健身、家居与内容研究一线，用各自的专业视角持续输出原创内容。</p>
+      </div>
+      <div class="authors" id="authorGrid">
+        <button class="author" data-bio="前服装买手，做了八年男装选品，擅长把版型问题讲清楚。他的视频里很少出现爆款推荐，更多是「这件衣服为什么合身」的结构分析。每周更新两期，坚持实拍不上模特图。">
+          <span class="avatar" style="background:linear-gradient(140deg,#2c3e50,#1b2a3a)">周</span>
+          <span class="info">
+            <h3>老周不将就 <span>穿搭</span></h3>
+            <span class="nums"><span>作品 186</span><span>粉丝 24.6 万</span></span>
+            <p>前服装买手，八年男装选品经验，擅长把版型、面料与场景讲成可执行的搭配方案，主理「质感三十天」专题。</p>
+          </span>
+        </button>
+        <button class="author" data-bio="皮肤科方向的内容创作者，做科普六年，习惯先讲原理再谈产品。她坚持在视频里标注成分浓度与使用频次，反对过度叠加护肤步骤，是社区里最常被引用参考的作者之一。">
+          <span class="avatar" style="background:linear-gradient(140deg,#e4572e,#f6b73c)">陈</span>
+          <span class="info">
+            <h3>陈默 <span>护肤</span></h3>
+            <span class="nums"><span>作品 142</span><span>粉丝 19.8 万</span></span>
+            <p>护肤科普创作者，擅长用数据与成分表解释皮肤问题，主打理性护肤与季节调整，深受油皮与混合皮观众信赖。</p>
+          </span>
+        </button>
+        <button class="author" data-bio="持证体能教练，长期服务久坐上班族。他的内容以「办公室能做什么」为切口，把训练计划压缩到十五分钟以内，并给出可替代的动作与呼吸节奏，强调循序渐进而不是一次练到位。">
+          <span class="avatar" style="background:linear-gradient(140deg,#3a4f6b,#5a7398)">准</span>
+          <span class="info">
+            <h3>阿准教练 <span>健身</span></h3>
+            <span class="nums"><span>作品 97</span><span>粉丝 15.2 万</span></span>
+            <p>体能教练，专注久坐人群的肩颈与核心训练，课程节奏克制，适合在家或在工位旁完成，强调长期坚持。</p>
+          </span>
+        </button>
+        <button class="author" data-bio="产品经理出身，后来做家居改造内容。他擅长用预算表控制改造范围，视频里常出现真实的采购单据与对比图，主张先解决动线再谈风格，被观众称为「最会算账的家居作者」。">
+          <span class="avatar" style="background:linear-gradient(140deg,#8a6d3b,#c9a25e)">木</span>
+          <span class="info">
+            <h3>木木在场 <span>家居</span></h3>
+            <span class="nums"><span>作品 73</span><span>粉丝 11.4 万</span></span>
+            <p>家居改造创作者，专注小户型与租住空间的性价比方案，习惯用清单与预算表呈现过程，内容落地性强。</p>
+          </span>
+        </button>
+        <button class="author" data-bio="在职 HR，做职场内容纯属记录。她把面试、汇报、沟通中的真实场景拍成短片，不提供绝对答案，只给出几种表达方式与各自的代价，帮助观众自己判断。">
+          <span class="avatar" style="background:linear-gradient(140deg,#4b6a5c,#7d9c8b)">许</span>
+          <span class="info">
+            <h3>许一川 <span>职场</span></h3>
+            <span class="nums"><span>作品 88</span><span>粉丝 13.7 万</span></span>
+            <p>职场内容创作者，现任职于人力资源岗位，擅长把沟通与表达拆成具体句式，内容真实、克制、不贩卖焦虑。</p>
+          </span>
+        </button>
+        <button class="author" data-bio="理发店店主，从业十一年。他拍发型内容时坚持先讲脸型与发质，再谈风格，避免给出「谁剪都好看」的误导结论。店里常客的现实反馈是他选题的重要来源。">
+          <span class="avatar" style="background:linear-gradient(140deg,#1b2a3a,#e4572e)">哲</span>
+          <span class="info">
+            <h3>剃刀阿哲 <span>发型</span></h3>
+            <span class="nums"><span>作品 64</span><span>粉丝 9.6 万</span></span>
+            <p>从业十一年的理发师，擅长脸型与发质分析，内容以对照图和实操演示为主，减少试错成本，口碑稳定。</p>
+          </span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 用户评价 -->
+  <section class="section" id="voices">
+    <div class="wrap">
+      <div class="section-hd">
+        <span class="eyebrow">用户口碑</span>
+        <h2>社区里的真实反馈</h2>
+        <p>来自评论区、问卷与专题投票的节选，包含认可，也包含具体的改进建议。</p>
+      </div>
+      <div class="comments">
+        <div class="comment">
+          <div class="who"><span class="mini-av" style="background:#2c3e50">李</span><span><b>李工不加糖</b><br><small>注册 2 年 · 穿搭专区</small></span></div>
+          <p>「一件大衣的七种穿法」我暂停截了十几张图，第二套直接照着买了同色系围巾。视频里标了价格区间这点很实在。</p>
+          <div class="stars">★★★★★</div>
+        </div>
+        <div class="comment">
+          <div class="who"><span class="mini-av" style="background:#e4572e">王</span><span><b>王木木</b><br><small>注册 8 个月 · 护肤专区</small></span></div>
+          <p>陈默那条洁面实测我看了两遍，下午出油时间那部分说得很细。唯一希望是能补一个干皮版本。</p>
+          <div class="stars">★★★★☆</div>
+        </div>
+        <div class="comment">
+          <div class="who"><span class="mini-av" style="background:#4b6a5c">赵</span><span><b>赵半山</b><br><small>注册 3 年 · 健身专区</small></span></div>
+          <p>跟着阿准练了两个月肩背，最明显的变化是下午不再习惯性塌腰。视频节奏不赶，适合我这种新手。</p>
+          <div class="stars">★★★★★</div>
+        </div>
+        <div class="comment">
+          <div class="who"><span class="mini-av" style="background:#8a6d3b">周</span><span><b>周末在改图</b><br><small>注册 1 年 · 家居专区</small></span></div>
+          <p>预算表那一段对我帮助最大，直接省掉两笔冲动消费。就是希望改造类视频能多给几个出租房方案。</p>
+          <div class="stars">★★★★☆</div>
+        </div>
+        <div class="comment">
+          <div class="who"><span class="mini-av" style="background:#3a4f6b">何</span><span><b>何同学在沪</b><br><small>注册 6 个月 · 职场专区</small></span></div>
+          <p>面试清单我打印出来贴在书桌上，表达那部分也照着练了几遍。不贩卖焦虑这点很难得。</p>
+          <div class="stars">★★★★★</div>
+        </div>
+        <div class="comment">
+          <div class="who"><span class="mini-av" style="background:#1b2a3a">吴</span><span><b>吴可乐</b><br><small>注册 4 个月 · 发型专区</small></span></div>
+          <p>脸型对照图终于讲清楚了，之前一直被推荐不适合的长度。希望多做几期发质偏硬的方案。</p>
+          <div class="stars">★★★★☆</div>
+        </div>
+        <div class="comment">
+          <div class="who"><span class="mini-av" style="background:#c9a25e">陈</span><span><b>陈小满</b><br><small>注册 2 年 · 全站</small></span></div>
+          <p>整体画面干净，广告痕迹少，这点在同类平台里算口碑很好的。收藏夹里已经存了四十多条。</p>
+          <div class="stars">★★★★★</div>
+        </div>
+        <div class="comment">
+          <div class="who"><span class="mini-av" style="background:#5a7398">林</span><span><b>林间有风</b><br><small>注册 5 个月 · 投稿作者</small></span></div>
+          <p>投过一次稿，编辑给了很具体的修改意见，不是一句「不符合标准」就退回，这点让我愿意继续投。</p>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 企业动态 + 合作 -->
+  <section class="section" id="news" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-hd">
+        <span class="eyebrow">企业动态 · 合作</span>
+        <h2>男ton志的近期官方发布</h2>
+        <p>内容更新、活动报名与品牌合作信息统一在这里公布，保证信息透明、可追溯。</p>
+      </div>
+      <div class="dual-grid">
+        <ul class="news">
+          <li>
+            <time>2026.11.26</time>
+            <div><b>冬季企划《质感三十天》正式上线</b><p>首批 12 期高清视频与 30 篇图文攻略同步更新，专题页支持按周检索与进度打卡。</p></div>
+          </li>
+          <li>
+            <time>2026.11.18</time>
+            <div><b>创作者招募第二期开启报名</b><p>面向穿搭、护肤、健身、家居四个方向开放投稿，通过审核后进入共创计划并获得后期支持。</p></div>
+          </li>
+          <li>
+            <time>2026.11.05</time>
+            <div><b>社区投票功能上线</b><p>每个专题页新增投票模块，选题方向由社区共同决定，投票结果将在下一期视频中公布。</p></div>
+          </li>
+          <li>
+            <time>2026.10.21</time>
+            <div><b>与三家生活方式品牌达成内容合作</b><p>合作内容统一标注「品牌合作」标签，实测数据同步公开，接受社区监督。</p></div>
+          </li>
+        </ul>
+        <div class="partners">
+          <div class="partner">素野衣研<small>男装合作品牌</small></div>
+          <div class="partner">清谷个护<small>护肤合作品牌</small></div>
+          <div class="partner">工位计划<small>办公家居合作</small></div>
+          <div class="partner">晨跑俱乐部<small>运动合作社区</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-hd" style="text-align:center">
+        <span class="eyebrow">帮助中心</span>
+        <h2>关于男ton志官网的常见问题</h2>
+        <p style="margin:10px auto 0">账号、投稿、内容与合作相关的问题，都能在这里找到答案。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>男ton志官网的内容都是原创的吗？</summary>
+          <div class="ans">是的。男ton志坚持原创拍摄与正版授权，视频画面、脚本与图文攻略均为团队或签约创作者原创，转载需获得书面授权。</div>
+        </details>
+        <details>
+          <summary>如何向平台投稿？审核周期多久？</summary>
+          <div class="ans">点击页面中的「投稿入口」提交选题与样片，领域编辑会在 5 个工作日内反馈。通过初审后进入共创流程，后期由团队协助完成。</div>
+        </details>
+        <details>
+          <summary>视频是否支持下载与离线观看？</summary>
+          <div class="ans">官网提供图文攻略与工具清单的下载，视频内容支持在站内收藏后离线缓存，具体以页面提示为准，请勿二次分发。</div>
+        </details>
+        <details>
+          <summary>专题企划的更新频率是怎样的？</summary>
+          <div class="ans">重点项目按周更新，一般在每周四晚间发布新一期；专题页会同步更新进度与社区投票结果。</div>
+        </details>
+        <details>
+          <summary>品牌合作内容会标注吗？</summary>
+          <div class="ans">会。所有商业合作内容均带「品牌合作」标签，实测数据不因合作而修改，社区可随时监督与反馈。</div>
+        </details>
+        <details>
+          <summary>账号数据与收藏会长期保存吗？</summary>
+          <div class="ans">注册账号的收藏、点赞与观看记录会持续保存，平台会定期做数据备份，保证内容生态的稳定运营。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿 CTA -->
+  <section class="section" id="submit" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把你的经验拍成一条男ton志视频</h2>
+          <p>无论你是从业者还是普通爱好者，只要有具体、真实、能落地的经验，都欢迎报名参与共创。我们提供脚本打磨、拍摄支持与后期资源。</p>
+        </div>
+        <div class="actions">
+          <button class="btn-primary" id="openSubmit3">立即投稿</button>
+          <button class="btn-ghost" id="openFeedback">反馈建议</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="brandline"><span class="mark">T</span>男ton志</div>
+        <p>男ton志官方网站，专注男性生活方式的原创视频品牌。我们以专业、真实、可执行为标准，持续运营高品质内容生态，与创作者和用户共同成长。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#videos">精选视频</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#voices">用户口碑</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于品牌</h4>
+        <ul>
+          <li><a href="#about">品牌解析</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#submit">投稿合作</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>商务合作：brand@manton.example</li>
+          <li>内容投稿：create@manton.example</li>
+          <li>工作时间：周一至周五 10:00-19:00</li>
+          <li>办公地址：上海市静安区创意园区 B 座 5 层</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 男ton志官方网站 · 版权所有 · 持续运营中</span>
+      <span>沪ICP备2026000000号-1 · 网络文化经营许可证</span>
+    </div>
+  </div>
+</footer>
+
+<!-- 弹窗 -->
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="投稿与反馈">
+    <button class="close" id="modalClose" aria-label="关闭">✕</button>
+    <h3 id="modalTitle">投稿给男ton志</h3>
+    <p id="modalDesc">留下你的选题方向与联系方式，编辑团队会在 5 个工作日内回复。</p>
+    <input type="text" id="modalName" placeholder="你的昵称">
+    <textarea id="modalText" rows="4" placeholder="简单描述你的选题或视频内容…"></textarea>
+    <button class="send" id="modalSend">提交</button>
+  </div>
+</div>
+
+<div class="toast" id="toast">已复制链接</div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  if(burger){
+    burger.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.textContent = open ? '✕' : '☰';
+    });
+    nav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        nav.classList.remove('open');
+        burger.textContent = '☰';
+        burger.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 搜索反馈 */
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var searchBtn = document.getElementById('searchBtn');
+  var seeds = [
+    {t:'一件大衣的七种穿法', h:'#videos'},
+    {t:'油皮冬季洁面实测', h:'#videos'},
+    {t:'办公室 15 分钟肩背训练', h:'#videos'},
+    {t:'面试前一晚准备清单', h:'#videos'},
+    {t:'质感三十天专题', h:'#topics'},
+    {t:'工位改造计划专题', h:'#topics'},
+    {t:'创作者招募报名', h:'#news'}
+  ];
+  function renderHint(kw){
+    if(!kw){
+      searchHint.classList.remove('show');
+      searchHint.innerHTML = '';
+      return;
+    }
+    var hits = seeds.filter(function(s){ return s.t.indexOf(kw) > -1; });
+    if(!hits.length){
+      searchHint.innerHTML = '<p>没有直接匹配「' + kw.replace(/[<>&]/g,'') + '」，为你推荐：</p>';
+      hits = seeds.slice(0,3);
+    }else{
+      searchHint.innerHTML = '<p>找到 ' + hits.length + ' 条相关内容</p>';
+    }
+    hits.forEach(function(s){
+      var a = document.createElement('a');
+      a.href = s.h;
+      a.textContent = s.t;
+      searchHint.appendChild(a);
+    });
+    searchHint.classList.add('show');
+  }
+  if(searchInput){
+    searchInput.addEventListener('input', function(){ renderHint(this.value.trim()); });
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ renderHint(this.value.trim()); }
+    });
+    searchBtn.addEventListener('click', function(){ renderHint(searchInput.value.trim()); });
+    document.addEventListener('click', function(e){
+      if(!e.target.closest('.search')) searchHint.classList.remove('show');
+    });
+  }
+
+  /* 点赞 +1 / 收藏切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt((b ? b.textContent : '0').replace(/[^0-9]/g,''), 10) || 0;
+      var on = btn.classList.toggle('on');
+      n += on ? 1 : -1;
+      if(b) b.textContent = n;
+      btn.childNodes[0].nodeValue = on ? '♥ 已赞 ' : '♡ 点赞 ';
+      showToast(on ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = 'https://manton.example/' + (btn.closest('section') ? btn.closest('section').id : 'video');
+      function done(){ showToast('链接已复制，可分享给朋友'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){ showToast('复制失败，请手动复制'); });
+      }else{
+        var tmp = document.createElement('textarea');
+        tmp.value = link;
+        document.body.appendChild(tmp);
+        tmp.select();
+        try{ document.execCommand('copy'); done(); }catch(e){ showToast('复制失败，请手动复制'); }
+        document.body.removeChild(tmp);
+      }
+    });
+  });
+
+  /* 作者信息弹窗 */
+  var authorGrid = document.getElementById('authorGrid');
+  if(authorGrid){
+    authorGrid.querySelectorAll('.author').forEach(function(card){
+      card.addEventListener('click', function(){
+        var name = card.querySelector('h3').childNodes[0].nodeValue.trim();
+        openModal('创作者：' + name, card.getAttribute('data-bio') || '', '关注该创作者');
+        document.getElementById('modalText').style.display = 'none';
+      });
+    });
+  }
+
+  /* 弹窗通用 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalText = document.getElementById('modalText');
+  var modalName = document.getElementById('modalName');
+  var sendBtn = document.getElementById('modalSend');
+  var modalMode = 'submit';
+
+  function openModal(title, desc, sendText){
+    modalTitle.textContent = title;
+    modalDesc.textContent = desc;
+    modalText.style.display = '';
+    modalName.value = '';
+    modalText.value = '';
+    sendBtn.textContent = sendText || '提交';
+    modalMask.classList.add('show');
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  sendBtn.addEventListener('click', function(){
+    if(!modalName.value.trim()){
+      showToast('请先填写昵称');
+      return;
+    }
+    closeModal();
+    showToast(modalMode === 'feedback' ? '反馈已收到，感谢你的建议' : '提交成功，编辑团队将尽快联系你');
+  });
+
+  function bindOpen(id, mode){
+    var el = document.getElementById(id);
+    if(el){
+      el.addEventListener('click', function(){
+        modalMode = mode;
+        if(mode === 'feedback'){
+          openModal('反馈建议', '遇到问题或有内容建议？告诉我们，团队会逐条查看。', '发送反馈');
+        }else{
+          openModal('投稿给男ton志', '留下你的选题方向与联系方式，编辑团队会在 5 个工作日内回复。', '提交投稿');
+        }
+      });
+    }
+  }
+  bindOpen('openSubmit','submit');
+  bindOpen('openSubmit2','submit');
+  bindOpen('openSubmit3','submit');
+  bindOpen('openFeedback','feedback');
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+  </html>
